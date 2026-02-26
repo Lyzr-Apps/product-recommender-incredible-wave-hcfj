@@ -1,0 +1,16 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "schema": {
+    "response_text": "string - The conversational response text from the agent",
+    "recommendations": "array - List of product recommendations (may be empty if asking clarifying questions)",
+    "recommendations[].product_name": "string - Name of the recommended product",
+    "recommendations[].description": "string - Brief description of the product",
+    "recommendations[].key_features": "array of strings - 2-3 key features",
+    "recommendations[].fit_reasoning": "string - Why this product fits the user's needs",
+    "is_clarifying": "boolean - Whether agent is asking clarifying questions"
+  }
+}
